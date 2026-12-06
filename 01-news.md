@@ -9,6 +9,13 @@ short_title: News
 
 ### Latest
 
+```{card} **Aversive vs. appetitive pain learning — out in Communications Biology**
+:header: 🎉 New paper
+:footer: November 19th 2026
+:link: https://doi.org/10.1038/s42003-026-11323-4
+"Shared and distinct neural pathways of aversive and appetitive pain-related learning" by Jialin Li et al. — a registered within-subject fMRI study in 68 volunteers finding shared substrates for both kinds of pain-related learning, but stronger aversive recruitment of mediodorsal thalamus, locus coeruleus and parahippocampal memory systems, and incomplete aversive extinction.
+```
+
 ```{card} **New preprint: a brain signature of pain relief (PARES)**
 :header: 🔥 Preprint
 :footer: August 25th 2026
