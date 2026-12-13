@@ -9,6 +9,13 @@ short_title: News
 
 ### Latest
 
+```{card} **Pain-related learning paper out in Communications Biology**
+:header: 🎉 New paper
+:footer: November 19th 2026
+:link: https://www.nature.com/articles/s42003-026-11323-4
+"Shared and distinct neural pathways of aversive and appetitive pain-related learning" by Jialin Li et al. — a registered within-subject fMRI study showing that aversive and appetitive pain learning share neural substrates, while aversive learning more strongly recruits rapid-encoding and persistent-memory systems.
+```
+
 ```{card} **New preprint: a brain signature of pain relief (PARES)**
 :header: 🔥 Preprint
 :footer: August 25th 2026
@@ -113,7 +120,7 @@ Our international consortium **NEUROFLEX** (“The Flexible Mind”) was selecte
 :header: 🔥 Preprint
 :footer: Apr 3th 2025
 :link: https://www.biorxiv.org/content/10.1101/2025.04.02.646781v1.abstract
-"Common and distinct neural mechanisms of aversive and appetitive pain-related learning" by Jialin Li et al.
+"Common and distinct neural mechanisms of aversive and appetitive pain-related learning" by Jialin Li et al. Now in *Communications Biology* — see above.
 ```
 
 ```{card} **Meet us on CCN2025 in Amsterdam!**
